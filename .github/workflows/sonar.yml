@@ -11,10 +11,10 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
+  - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+    with:
+      fetch-depth: 0
 
-      - uses: SonarSource/sonarqube-scan-action@v7
-        env:
-          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+  - uses: SonarSource/sonarqube-scan-action@bf55edb2f0a8d8c9735d48721c0b395d9e5b6020 # v7
+    env:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
